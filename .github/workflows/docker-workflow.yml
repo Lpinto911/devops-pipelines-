@@ -75,5 +75,5 @@ jobs:
 
       - name: Deploy files
         run: |
-          helm show chart oci://registry-1.docker.io/lpintofsgrp/mi-chart --version 7
-          helm upgrade --install microservicio-1 oci://registry-1.docker.io/lpintofsgrp/mi-chart --version 7 --values values.yaml
+          helm show chart oci://registry-1.docker.io/lpintofsgrp/mi-chart --version 6
+          helm upgrade --install microservicio-1 oci://registry-1.docker.io/lpintofsgrp/mi-chart --version 6 --values values.yaml
